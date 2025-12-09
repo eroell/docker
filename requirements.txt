@@ -1,0 +1,7 @@
+jupyterlab
+imbalanced-learn
+lightgbm
+tslearn
+seaborn
+holoviews
+bokeh
